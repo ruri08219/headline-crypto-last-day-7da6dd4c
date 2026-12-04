@@ -3,11 +3,15 @@
 
 One line only. The program writes the headline to /output/entry.txt
 (or $MAKEFUN_OUTPUT_DIR/entry.txt) as UTF-8 text, mode 0644.
+
+Revision (v2): sharpened the heirloom detail — "the Wallet Address" became
+"His Bitcoin Address": a real, personal, technical term (a bc1q... string),
+so the image of framing it for the grandkids lands harder.
 """
 import os
 import tempfile
 
-ENTRY = "After 17 Years, Local Man's Life Savings Worth $4.12; He Frames the Wallet Address 'for the Grandkids'"
+ENTRY = "After 17 Years, Local Man's Life Savings Worth $4.12; He Frames His Bitcoin Address 'for the Grandkids'"
 
 
 def main():
